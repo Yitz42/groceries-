@@ -3,27 +3,27 @@
     "id": "25720157",
     "name": "Bananas, per lb",
     "size": "per lb",
-    "price": 0.16,
-    "price_text": "$0.16 each (est.)",
-    "unit_price": "$0.49 / lb",
+    "price": 0.15,
+    "price_text": "$0.15 each (est.)",
+    "unit_price": "$0.44 / lb",
     "url": "https://www.aldi.us/store/aldi/products/25720157-bananas-per-lb"
   },
   {
-    "id": "17770879",
-    "name": "Honeycrisp Apples",
-    "size": "2 lb",
-    "price": 2.65,
-    "price_text": "$2.65",
-    "unit_price": "$1.32 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/17770879-honeycrisp-apples-bag-2-lb"
+    "id": "3111634",
+    "name": "Large Avocados, each",
+    "size": "1 each",
+    "price": 0.65,
+    "price_text": "$0.65",
+    "unit_price": "$0.65 / each",
+    "url": "https://www.aldi.us/store/aldi/products/3111634-avocado-each"
   },
   {
     "id": "17327097",
     "name": "Raspberries",
     "size": "6 oz",
-    "price": 2.55,
-    "price_text": "$2.55",
-    "unit_price": "$6.80 / lb",
+    "price": 2.29,
+    "price_text": "$2.29",
+    "unit_price": "$6.11 / lb",
     "url": "https://www.aldi.us/store/aldi/products/17327097-raspberries-package-6-oz"
   },
   {
@@ -36,13 +36,13 @@
     "url": "https://www.aldi.us/store/aldi/products/16527122-mandarin-clementine-3-lbs"
   },
   {
-    "id": "3111634",
-    "name": "Large Avocados, each",
-    "size": "1 each",
-    "price": 0.75,
-    "price_text": "$0.75",
-    "unit_price": "$0.75 / each",
-    "url": "https://www.aldi.us/store/aldi/products/3111634-avocado-each"
+    "id": "17327025",
+    "name": "Blackberries",
+    "size": "6 oz",
+    "price": 1.49,
+    "price_text": "$1.49",
+    "unit_price": "$3.97 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/17327025-blackberries-6-oz"
   },
   {
     "id": "16553260",
@@ -54,39 +54,39 @@
     "url": "https://www.aldi.us/store/aldi/products/16553260-navel-orange-bag-4-lbs"
   },
   {
-    "id": "26489977",
-    "name": "Autumn Glory Apples",
+    "id": "25725888",
+    "name": "Limes, each",
     "size": "1 each",
-    "price": 3.19,
-    "price_text": "$3.19",
-    "unit_price": "$3.19 / each",
-    "url": "https://www.aldi.us/store/aldi/products/26489977-autumn-glory-apples-bag-3-lb"
+    "price": 0.29,
+    "price_text": "$0.29",
+    "unit_price": "$0.29 / each",
+    "url": "https://www.aldi.us/store/aldi/products/25725888-limes-each"
   },
   {
-    "id": "26312015",
-    "name": "Blueberries",
-    "size": "11 oz",
-    "price": 4.39,
-    "price_text": "$4.39",
-    "unit_price": "$6.39 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/26312015-always-fresh-farms-blueberries-11-oz"
+    "id": "305371",
+    "name": "Red Grapes",
+    "size": "1 ct",
+    "price": 1.69,
+    "price_text": "$1.69 /lb",
+    "unit_price": "$1.69 /lb",
+    "url": "https://www.aldi.us/store/aldi/products/305371-red-grapes-each"
   },
   {
-    "id": "133878088",
-    "name": "ALDI Frozen Sour Grapes",
-    "size": "8 oz",
-    "price": 4.39,
-    "price_text": "$4.39",
-    "unit_price": "$8.78 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/133878088-aldi-sour-coated-fruit-test-sour-grapes-8-oz"
+    "id": "19242784",
+    "name": "Green Grapes, per lb",
+    "size": "per lb",
+    "price": 4.03,
+    "price_text": "$4.03 /pkg (est.)",
+    "unit_price": "$1.79 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/19242784-green-grapes-per-lb"
   },
   {
-    "id": "17328078",
-    "name": "Golden Kiwi",
-    "size": "1 lb container",
-    "price": 5.15,
-    "price_text": "$5.15",
-    "unit_price": "$5.15 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/17328078-golden-kiwi-package-1-lb"
+    "id": "3254711",
+    "name": "Pomegranate",
+    "size": "1 each",
+    "price": 1.89,
+    "price_text": "$1.89",
+    "unit_price": "$1.89 / each",
+    "url": "https://www.aldi.us/store/aldi/products/3254711-pomegranate-each"
   }
 ]
