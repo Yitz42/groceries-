@@ -54,15 +54,6 @@
     "url": "https://www.aldi.us/store/aldi/products/16527122-mandarin-clementine-3-lbs"
   },
   {
-    "id": "17327097",
-    "name": "Raspberries",
-    "size": "6 oz",
-    "price": 2.29,
-    "price_text": "$2.29",
-    "unit_price": "$6.11 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/17327097-raspberries-package-6-oz"
-  },
-  {
     "id": "3254711",
     "name": "Pomegranate",
     "size": "1 each",
@@ -70,6 +61,15 @@
     "price_text": "$1.89",
     "unit_price": "$1.89 / each",
     "url": "https://www.aldi.us/store/aldi/products/3254711-pomegranate-each"
+  },
+  {
+    "id": "17327097",
+    "name": "Raspberries",
+    "size": "6 oz",
+    "price": 2.29,
+    "price_text": "$2.29",
+    "unit_price": "$6.11 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/17327097-raspberries-package-6-oz"
   },
   {
     "id": "16767867",
@@ -81,12 +81,12 @@
     "url": "https://www.aldi.us/store/aldi/products/16767867-green-kiwi-package-1-lb"
   },
   {
-    "id": "19242784",
-    "name": "Green Grapes, per lb",
-    "size": "per lb",
-    "price": 4.03,
-    "price_text": "$4.03 /pkg (est.)",
-    "unit_price": "$1.79 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/19242784-green-grapes-per-lb"
+    "id": "26312015",
+    "name": "Blueberries",
+    "size": "11 oz",
+    "price": 4.85,
+    "price_text": "$4.85",
+    "unit_price": "$7.05 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/26312015-always-fresh-farms-blueberries-11-oz"
   }
 ]
