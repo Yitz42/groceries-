@@ -18,22 +18,13 @@
     "url": "https://www.aldi.us/store/aldi/products/17770879-honeycrisp-apples-bag-2-lb"
   },
   {
-    "id": "17327097",
-    "name": "Raspberries",
-    "size": "6 oz",
-    "price": 2.55,
-    "price_text": "$2.55",
-    "unit_price": "$6.80 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/17327097-raspberries-package-6-oz"
-  },
-  {
-    "id": "17327025",
-    "name": "Blackberries",
-    "size": "6 oz",
-    "price": 2.55,
-    "price_text": "$2.55",
-    "unit_price": "$6.80 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/17327025-blackberries-6-oz"
+    "id": "16767867",
+    "name": "Kiwi",
+    "size": "1 container",
+    "price": 3.99,
+    "price_text": "$3.99",
+    "unit_price": "$3.99 / each",
+    "url": "https://www.aldi.us/store/aldi/products/16767867-green-kiwi-package-1-lb"
   },
   {
     "id": "3111634",
@@ -45,6 +36,15 @@
     "url": "https://www.aldi.us/store/aldi/products/3111634-avocado-each"
   },
   {
+    "id": "17327097",
+    "name": "Raspberries",
+    "size": "6 oz",
+    "price": 2.55,
+    "price_text": "$2.55",
+    "unit_price": "$6.80 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/17327097-raspberries-package-6-oz"
+  },
+  {
     "id": "16553260",
     "name": "Fresh Navel Oranges",
     "size": "4 lb",
@@ -52,6 +52,15 @@
     "price_text": "$2.99",
     "unit_price": "$0.75 / lb",
     "url": "https://www.aldi.us/store/aldi/products/16553260-navel-orange-bag-4-lbs"
+  },
+  {
+    "id": "17327025",
+    "name": "Blackberries",
+    "size": "6 oz",
+    "price": 2.55,
+    "price_text": "$2.55",
+    "unit_price": "$6.80 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/17327025-blackberries-6-oz"
   },
   {
     "id": "16527122",
@@ -63,15 +72,6 @@
     "url": "https://www.aldi.us/store/aldi/products/16527122-mandarin-clementine-3-lbs"
   },
   {
-    "id": "16383764",
-    "name": "Strawberries",
-    "size": "1 lb",
-    "price": 4.79,
-    "price_text": "$4.79",
-    "unit_price": "$4.79 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/16383764-whole-strawberries-1-lb"
-  },
-  {
     "id": "26312015",
     "name": "Blueberries",
     "size": "11 oz",
@@ -81,13 +81,13 @@
     "url": "https://www.aldi.us/store/aldi/products/26312015-always-fresh-farms-blueberries-11-oz"
   },
   {
-    "id": "305371",
-    "name": "Red Grapes",
-    "size": "1 ct",
-    "price": 1.49,
-    "price_text": "$1.49 /lb",
-    "unit_price": "$1.49 /lb",
-    "url": "https://www.aldi.us/store/aldi/products/305371-red-grapes-each"
+    "id": "268656",
+    "name": "Cotton Candy Grapes",
+    "size": "1 oz",
+    "price": 8.79,
+    "price_text": "$8.79",
+    "unit_price": "$140.64 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/268656-cotton-candy-grapes-each"
   },
   {
     "id": "16613447",
@@ -97,24 +97,6 @@
     "price_text": "$2.75",
     "unit_price": "$0.92 / lb",
     "url": "https://www.aldi.us/store/aldi/products/16613447-sweet-potato-bag-3-lbs"
-  },
-  {
-    "id": "3289577",
-    "name": "Cocktail Tomatoes On the Vine",
-    "size": "1 each",
-    "price": 3.29,
-    "price_text": "$3.29",
-    "unit_price": "$3.29 / each",
-    "url": "https://www.aldi.us/store/aldi/products/3289577-tomatoes-campari-per-lb"
-  },
-  {
-    "id": "16856232",
-    "name": "Radishes",
-    "size": "16 oz",
-    "price": 2.09,
-    "price_text": "$2.09",
-    "unit_price": "$2.09 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/16856232-radish-1-lb"
   },
   {
     "id": "152458",
@@ -135,6 +117,15 @@
     "url": "https://www.aldi.us/store/aldi/products/20041343-little-salad-bar-spinach-8-oz"
   },
   {
+    "id": "16856232",
+    "name": "Radishes",
+    "size": "16 oz",
+    "price": 2.09,
+    "price_text": "$2.09",
+    "unit_price": "$2.09 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/16856232-radish-1-lb"
+  },
+  {
     "id": "3253345",
     "name": "Cucumber, each",
     "size": "1 each",
@@ -142,15 +133,6 @@
     "price_text": "$0.85",
     "unit_price": "$0.85 / each",
     "url": "https://www.aldi.us/store/aldi/products/3253345-cucumber-each"
-  },
-  {
-    "id": "18649254",
-    "name": "Little Salad Bar Shredded Lettuce",
-    "size": "8 oz",
-    "price": 2.65,
-    "price_text": "$2.65",
-    "unit_price": "$5.30 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/18649254-little-salad-bar-shredded-lettuce-finely-chopped-iceberg-lettuce-for-tacos-snadwiches-and-salads-8-oz"
   },
   {
     "id": "20206250",
@@ -162,13 +144,22 @@
     "url": "https://www.aldi.us/store/aldi/products/20206250-broccoli-crowns-per-lb"
   },
   {
-    "id": "71183718",
-    "name": "Cut Green Beans",
-    "size": "12 oz",
+    "id": "18649254",
+    "name": "Little Salad Bar Shredded Lettuce",
+    "size": "8 oz",
     "price": 2.65,
     "price_text": "$2.65",
-    "unit_price": "$3.53 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/71183718-green-beans"
+    "unit_price": "$5.30 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/18649254-little-salad-bar-shredded-lettuce-finely-chopped-iceberg-lettuce-for-tacos-snadwiches-and-salads-8-oz"
+  },
+  {
+    "id": "18663454",
+    "name": "Freshire Farms Asparagus",
+    "size": "1 lb bunch",
+    "price": 4.65,
+    "price_text": "$4.65",
+    "unit_price": "$4.65 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/18663454-asparagus-1-lb"
   },
   {
     "id": "16606112",
@@ -178,6 +169,15 @@
     "price_text": "$1.45",
     "unit_price": "$1.45 / lb",
     "url": "https://www.aldi.us/store/aldi/products/16606112-celery-package-per-lb"
+  },
+  {
+    "id": "17327058",
+    "name": "Baby Bella Mushrooms",
+    "size": "8 oz",
+    "price": 1.69,
+    "price_text": "$1.69",
+    "unit_price": "$3.38 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/17327058-crimini-brown-mushroom-package-8-oz"
   },
   {
     "id": "20047391",
