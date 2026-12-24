@@ -9,6 +9,15 @@
     "url": "https://www.aldi.us/store/aldi/products/25720157-bananas-per-lb"
   },
   {
+    "id": "17770879",
+    "name": "Honeycrisp Apples",
+    "size": "2 lb",
+    "price": 3.29,
+    "price_text": "$3.29",
+    "unit_price": "$1.65 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/17770879-honeycrisp-apples-bag-2-lb"
+  },
+  {
     "id": "17327025",
     "name": "Blackberries",
     "size": "6 oz",
@@ -27,13 +36,13 @@
     "url": "https://www.aldi.us/store/aldi/products/16527122-mandarin-clementine-3-lbs"
   },
   {
-    "id": "17770879",
-    "name": "Honeycrisp Apples",
-    "size": "2 lb",
-    "price": 3.29,
-    "price_text": "$3.29",
-    "unit_price": "$1.65 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/17770879-honeycrisp-apples-bag-2-lb"
+    "id": "16767867",
+    "name": "Kiwi",
+    "size": "1 container",
+    "price": 4.39,
+    "price_text": "$4.39",
+    "unit_price": "$4.39 / each",
+    "url": "https://www.aldi.us/store/aldi/products/16767867-green-kiwi-package-1-lb"
   },
   {
     "id": "26312015",
@@ -43,15 +52,6 @@
     "price_text": "$4.79",
     "unit_price": "$6.97 / lb",
     "url": "https://www.aldi.us/store/aldi/products/26312015-always-fresh-farms-blueberries-11-oz"
-  },
-  {
-    "id": "16767867",
-    "name": "Kiwi",
-    "size": "1 container",
-    "price": 4.39,
-    "price_text": "$4.39",
-    "unit_price": "$4.39 / each",
-    "url": "https://www.aldi.us/store/aldi/products/16767867-green-kiwi-package-1-lb"
   },
   {
     "id": "16553260",
@@ -81,13 +81,13 @@
     "url": "https://www.aldi.us/store/aldi/products/16383764-whole-strawberries-1-lb"
   },
   {
-    "id": "19242784",
-    "name": "Green Grapes, per lb",
-    "size": "per lb",
-    "price": 4.39,
-    "price_text": "$4.39 /pkg (est.)",
-    "unit_price": "$1.95 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/19242784-green-grapes-per-lb"
+    "id": "268656",
+    "name": "Cotton Candy Grapes",
+    "size": "1 oz",
+    "price": 8.79,
+    "price_text": "$8.79",
+    "unit_price": "$140.64 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/268656-cotton-candy-grapes-each"
   },
   {
     "id": "18649254",
@@ -108,6 +108,15 @@
     "url": "https://www.aldi.us/store/aldi/products/152458-the-little-potato-company-potatoes-fresh-creamer-dynamic-duo-1-5-lb"
   },
   {
+    "id": "17327058",
+    "name": "Baby Bella Mushrooms",
+    "size": "8 oz",
+    "price": 1.75,
+    "price_text": "$1.75",
+    "unit_price": "$3.50 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/17327058-crimini-brown-mushroom-package-8-oz"
+  },
+  {
     "id": "17736837",
     "name": "Green Onions",
     "size": "5.5 oz",
@@ -124,15 +133,6 @@
     "price_text": "$2.29 each (est.)",
     "unit_price": "$2.09 / lb",
     "url": "https://www.aldi.us/store/aldi/products/20206250-broccoli-crowns-per-lb"
-  },
-  {
-    "id": "17327058",
-    "name": "Baby Bella Mushrooms",
-    "size": "8 oz",
-    "price": 1.75,
-    "price_text": "$1.75",
-    "unit_price": "$3.50 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/17327058-crimini-brown-mushroom-package-8-oz"
   },
   {
     "id": "16553277",
@@ -153,6 +153,15 @@
     "url": "https://www.aldi.us/store/aldi/products/3253345-cucumber-each"
   },
   {
+    "id": "16856232",
+    "name": "Radishes",
+    "size": "16 oz",
+    "price": 2.09,
+    "price_text": "$2.09",
+    "unit_price": "$2.09 / lb",
+    "url": "https://www.aldi.us/store/aldi/products/16856232-radish-1-lb"
+  },
+  {
     "id": "16507392",
     "name": "Fresh Yellow Onions",
     "size": "3 lb",
@@ -169,15 +178,6 @@
     "price_text": "$0.95",
     "unit_price": "$0.95 / each",
     "url": "https://www.aldi.us/store/aldi/products/16614423-english-seedless-cucumber-each"
-  },
-  {
-    "id": "16856232",
-    "name": "Radishes",
-    "size": "16 oz",
-    "price": 2.09,
-    "price_text": "$2.09",
-    "unit_price": "$2.09 / lb",
-    "url": "https://www.aldi.us/store/aldi/products/16856232-radish-1-lb"
   },
   {
     "id": "20047391",
