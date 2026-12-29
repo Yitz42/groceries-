@@ -1,39 +1,39 @@
 # ALDI produce prices
 
-Updated 2026-12-28 from https://www.aldi.us/store/aldi/pages/fresh-produce (default store; prices change).
+Updated 2026-12-29 from https://www.aldi.us/store/aldi/pages/fresh-produce (default store; prices change).
 Updated daily by `.github/workflows/update-aldi-produce.yml`; run manually with `python3 scripts/fetch_aldi_produce.py --csv aldi-produce.csv --json aldi-produce.json && python3 scripts/build_md.py`.
 
 | Item | Size | Price | Unit price |
 |---|---|---|---|
-| [Bananas, per lb](https://www.aldi.us/store/aldi/products/25720157-bananas-per-lb) | per lb | $0.13 each (est.) | $0.39 / lb |
-| [Honeycrisp Apples](https://www.aldi.us/store/aldi/products/17770879-honeycrisp-apples-bag-2-lb) | 2 lb | $3.29 | $1.65 / lb |
-| [Kiwi](https://www.aldi.us/store/aldi/products/16767867-green-kiwi-package-1-lb) | 1 container | $4.39 | $4.39 / each |
-| [Strawberries](https://www.aldi.us/store/aldi/products/16383764-whole-strawberries-1-lb) | 1 lb | $4.39 | $4.39 / lb |
+| [Bananas, per lb](https://www.aldi.us/store/aldi/products/25720157-bananas-per-lb) | per lb | $0.15 each (est.) | $0.44 / lb |
 | [Fresh Navel Oranges](https://www.aldi.us/store/aldi/products/16553260-navel-orange-bag-4-lbs) | 4 lb | $2.99 | $0.75 / lb |
-| [Raspberries](https://www.aldi.us/store/aldi/products/17327097-raspberries-package-6-oz) | 6 oz | $2.85 | $7.60 / lb |
-| [Blueberries](https://www.aldi.us/store/aldi/products/26312015-always-fresh-farms-blueberries-11-oz) | 11 oz | $4.85 | $7.05 / lb |
-| [Green Grapes, per lb](https://www.aldi.us/store/aldi/products/19242784-green-grapes-per-lb) | per lb | $4.48 /pkg (est.) | $1.99 / lb |
+| [Honeycrisp Apples](https://www.aldi.us/store/aldi/products/17770879-honeycrisp-apples-bag-2-lb) | 2 lb | $2.75 | $1.38 / lb |
 | [Blackberries](https://www.aldi.us/store/aldi/products/17327025-blackberries-6-oz) | 6 oz | $2.55 | $6.80 / lb |
 | [Mandarin Oranges](https://www.aldi.us/store/aldi/products/16527122-mandarin-clementine-3-lbs) | 3 lb | $2.69 | $0.90 / lb |
-| [Sweet Potatoes](https://www.aldi.us/store/aldi/products/16613447-sweet-potato-bag-3-lbs) | 3 lb | $2.75 | $0.92 / lb |
-| [Radishes](https://www.aldi.us/store/aldi/products/16856232-radish-1-lb) | 16 oz | $2.09 | $2.09 / lb |
+| [Raspberries](https://www.aldi.us/store/aldi/products/17327097-raspberries-package-6-oz) | 6 oz | $2.55 | $6.80 / lb |
+| [Kiwi](https://www.aldi.us/store/aldi/products/16767867-green-kiwi-package-1-lb) | 1 container | $4.39 | $4.39 / each |
+| [Blueberries](https://www.aldi.us/store/aldi/products/26312015-always-fresh-farms-blueberries-11-oz) | 11 oz | $4.85 | $7.05 / lb |
+| [Raspberry Oranges 2lb](https://www.aldi.us/store/aldi/products/20673164-kings-river-packing-california-moro-oranges-2-lb) | 2 lb | $3.29 | $1.65 / lb |
+| [Large Avocados, each](https://www.aldi.us/store/aldi/products/18533406-hass-avocado-large-each) | 1 each | $0.65 | $0.65 / each |
+| [Mini Cucumbers](https://www.aldi.us/store/aldi/products/16553277-mini-cucumber-1-lb) | 1 lb | $1.69 | $1.69 / lb |
 | [Green Onions](https://www.aldi.us/store/aldi/products/17736837-green-onions-scallions-5-5-oz) | 5.5 oz | $1.05 | $3.05 / lb |
-| [Mini Cucumbers](https://www.aldi.us/store/aldi/products/16553277-mini-cucumber-1-lb) | 1 lb | $1.89 | $1.89 / lb |
 | [Little Salad Bar Spinach](https://www.aldi.us/store/aldi/products/20041343-little-salad-bar-spinach-8-oz) | 8 oz | $2.09 | $4.18 / lb |
 | [Broccoli Crowns, per lb](https://www.aldi.us/store/aldi/products/20206250-broccoli-crowns-per-lb) | per lb | $2.29 each (est.) | $2.09 / lb |
-| [Little Salad Bar Shredded Lettuce](https://www.aldi.us/store/aldi/products/18649254-little-salad-bar-shredded-lettuce-finely-chopped-iceberg-lettuce-for-tacos-snadwiches-and-salads-8-oz) | 8 oz | $2.65 | $5.30 / lb |
-| [Baby Bella Mushrooms](https://www.aldi.us/store/aldi/products/17327058-crimini-brown-mushroom-package-8-oz) | 8 oz | $2.09 | $4.18 / lb |
-| [Fresh Yellow Onions](https://www.aldi.us/store/aldi/products/16507392-yellow-onion-bag-3-lbs) | 3 lb | $2.45 | $0.82 / lb |
-| [Freshire Farms Asparagus](https://www.aldi.us/store/aldi/products/18663454-asparagus-1-lb) | 1 lb bunch | $5.05 | $5.05 / lb |
+| [Baby Bella Mushrooms](https://www.aldi.us/store/aldi/products/17327058-crimini-brown-mushroom-package-8-oz) | 8 oz | $1.49 | $2.98 / lb |
+| [Sweet Potatoes](https://www.aldi.us/store/aldi/products/16613447-sweet-potato-bag-3-lbs) | 3 lb | $2.75 | $0.92 / lb |
+| [Freshire Farms Asparagus](https://www.aldi.us/store/aldi/products/18663454-asparagus-1-lb) | 1 lb bunch | $3.85 | $3.85 / lb |
+| [Fresh Yellow Onions](https://www.aldi.us/store/aldi/products/16507392-yellow-onion-bag-3-lbs) | 3 lb | $1.65 | $0.55 / lb |
+| [Carrots, Package](https://www.aldi.us/store/aldi/products/17837662-carrot-2-lbs) | 2 lb container | $1.45 | $0.72 / lb |
+| [Brussels Sprouts](https://www.aldi.us/store/aldi/products/25945596-brussels-sprouts-1-lb) | 1 lb | $3.05 | $3.05 / lb |
 | [Little Salad Bar Caesar Salad Kit](https://www.aldi.us/store/aldi/products/20047391-little-salad-bar-romaine-lettuce-caesar-dressing-shredded-cheese-and-croutons-caesar-salad-dressing-toppings-kit-10-5-oz) | 10.5 oz | $3.09 | $4.71 / lb |
-| [Little Salad Bar Caesar Chopped Salad Kit](https://www.aldi.us/store/aldi/products/37367529-caesar-chopped-salad-kit) | 10.5 oz | $3.25 | $4.95 / lb |
-| [Farmhouse Ranch Chopped Kit](https://www.aldi.us/store/aldi/products/73768476-fresh-express-kit-farmhouse-ranch-ch) | 11.1 oz | $3.25 | $4.68 / lb |
+| [Little Salad Bar Caesar Chop Salad Kit](https://www.aldi.us/store/aldi/products/25577975-little-salad-bar-chopped-caesar-salad-10-8-oz) | 10.5 oz | $3.25 | $4.95 / lb |
+| [Little Salad Bar Chicken Caesar Salad with Parmesan & Caesar Dressing](https://www.aldi.us/store/aldi/products/20324374-little-salad-bar-chicken-caesar-salad-bowl-6-25-oz) | 6.25 oz | $3.09 | $7.91 / lb |
+| [Little Salad Bar Asian Chopped Salad Kit with Sesame Dressing](https://www.aldi.us/store/aldi/products/26274168-little-salad-bar-asian-chopped-salad-kit-12-3-oz) | 12 oz | $3.25 | $4.33 / lb |
 | [Little Salad Bar Sweet Onion Vinaigrette Sunflower Chopped Salad Kit](https://www.aldi.us/store/aldi/products/20234221-little-salad-bar-sunflower-chopped-salad-kit-12-oz) | 12 oz | $3.25 | $4.33 / lb |
 | [Little Salad Bar Southwest Chopped Salad Kit](https://www.aldi.us/store/aldi/products/21008938-little-salad-bar-southwest-chopped-salad-kit-12-oz) | 12 oz | $3.25 | $4.33 / lb |
-| [Little Salad Bar Chicken Caesar Salad Bowl](https://www.aldi.us/store/aldi/products/20208885-little-salad-bar-chicken-caesar-salad-bowl-5-75-oz) | 5.75 oz | $3.19 | $8.88 / lb |
+| [Pesto Ranch Chopped Salad Kit](https://www.aldi.us/store/aldi/products/87206955-dole-pesto-ranch-chopped-kit) | 1 each | $3.25 | $3.25 / each |
 | [Little Salad Bar Sweet Kale Chopped Salad Kit](https://www.aldi.us/store/aldi/products/20214660-little-salad-bar-sweet-kale-chopped-salad-kit-12-oz) | 12.2 oz | $3.25 | $4.26 / lb |
-| [Little Salad Bar Asian Chopped Salad Kit with Sesame Dressing](https://www.aldi.us/store/aldi/products/20234180-little-salad-bar-limit-6-asian-chopped-salad-kit-12-oz) | 12.3 oz | $3.25 | $4.23 / lb |
-| [Little Salad Bar Santa Fe Style Chicken Salad](https://www.aldi.us/store/aldi/products/18649737-little-salad-bar-santa-fe-style-salad-each) | 5.2 oz | $3.19 | $9.82 / lb |
-| [Little Salad Bar Chef Salad with Smoked Turkey & Ham](https://www.aldi.us/store/aldi/products/27606630-little-salad-bar-chef-salad-bowl-6-2-oz) | 6.2 oz | $3.19 | $8.23 / lb |
+| [Little Salad Bar Santa Fe Salad Bowl](https://www.aldi.us/store/aldi/products/30315064-little-salad-bar-santa-fe-salad-bowl-5-2-oz) | 6.25 oz | $3.09 | $7.91 / lb |
+| [Little Salad Bar Chef Salad with Smoked Turkey & Ham](https://www.aldi.us/store/aldi/products/20313843-little-salad-bar-chef-salad-bowl-7-75-oz) | 6.95 oz | $3.09 | $7.11 / lb |
 
 30 items (only those in the page's initial HTML).
